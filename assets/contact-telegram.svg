@@ -5,6 +5,6 @@
 <line x1="98.976" y1="0" x2="98.976" y2="40" stroke="#FF1E3C" stroke-opacity=".45"/>
 <circle class="sw" cx="13" cy="20.0" r="3" fill="#FF1E3C"/>
 <text x="22" y="24.0" style="fill:#FF1E3C;font-size:11px;letter-spacing:1.5px;font-weight:700">TELEGRAM</text>
-<text x="112.976" y="24.5" style="fill:#fff;font-size:13px">@your_username</text>
+<text x="112.976" y="24.5" style="fill:#fff;font-size:13px">@crimsonJS</text>
 <text x="236" y="24.5" text-anchor="end" style="fill:#FF1E3C;font-size:12px">↗</text>
 </svg>
